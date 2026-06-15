@@ -1,0 +1,3 @@
+SOCIAL SHARE IMAGE — paste file here
+====================================
+  og-image.jpg   (1.91:1, 1200x630) — the link-preview card for WhatsApp/LinkedIn/etc.

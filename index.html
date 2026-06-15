@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Set theme before paint to avoid a flash: stored choice, else system preference -->
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('theme');
+        if (t !== 'light' && t !== 'dark') {
+          t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        }
+        document.documentElement.setAttribute('data-theme', t);
+      } catch (e) {}
+    })();
+  </script>
+
+  <title>Owais Khan — Hotel &amp; Destination Content | Dubai Food &amp; Travel Creator</title>
+  <meta name="description" content="Licensed Dubai creator producing coverage for luxury hotels, resorts, restaurants and destination boards. 185K followers, 2.4M monthly reach, 6.2% engagement across affluent UAE, KSA &amp; UK travellers. Request the media kit and rates.">
+
+  <meta property="og:title" content="Owais Khan — Content that fills rooms and books tables">
+  <meta property="og:description" content="Licensed luxury hospitality and travel coverage reaching affluent UAE, KSA and UK travellers. Request the media kit and rates.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://owaiskhan.co">
+  <!-- REPLACE: og:image -->
+  <meta property="og:image" content="https://owaiskhan.co/assets/social/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="canonical" href="https://owaiskhan.co">
+
+  <!-- Google Fonts: Cormorant Garamond (display serif) + Inter (body/UI) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- JSON-LD structured data: surfaces the creator + licensed professional service to search engines -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "name": "Owais Khan",
+        "jobTitle": "Content Creator",
+        "description": "Licensed Dubai creator producing food and travel coverage for luxury hotels, resorts and destination tourism boards across the UAE, KSA and UK.",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Dubai",
+          "addressCountry": "AE"
+        },
+        "areaServed": ["United Arab Emirates", "Saudi Arabia", "United Kingdom"],
+        "sameAs": [
+          "https://www.instagram.com/REPLACE_HANDLE",
+          "https://www.tiktok.com/@REPLACE_HANDLE",
+          "https://www.youtube.com/@REPLACE_HANDLE"
+        ]
+      },
+      {
+        "@type": "ProfessionalService",
+        "name": "Owais Khan — Hospitality &amp; Travel Content",
+        "description": "Licensed UAE content for luxury hotels, resorts and destination tourism boards — full usage rights and Media Council Advertiser Permit, with restaurant features as supporting craft.",
+        "areaServed": ["United Arab Emirates", "Saudi Arabia", "United Kingdom", "Europe"],
+        "provider": { "@type": "Person", "name": "Owais Khan" }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <!-- ================= NAVIGATION (sticky) ================= -->
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#top" class="nav__brand">Owais Khan</a>
+      <nav class="nav__links" aria-label="Primary">
+        <a href="#work" data-nav>Work</a>
+        <a href="#audience" data-nav>Audience</a>
+        <a href="#for-hotels" data-nav>Partner With Me</a>
+        <a href="#inquire" data-nav>Inquire</a>
+      </nav>
+      <button class="nav__theme" id="themeToggle" type="button" aria-label="Toggle dark mode">
+        <svg class="nav__theme-moon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        <svg class="nav__theme-sun" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.9 19.1l1.6-1.6M17.5 6.5l1.6-1.6"/></svg>
+      </button>
+      <a href="#inquire" class="btn btn--dark nav__cta">
+        <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 16v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3"/><path d="M8 9l4-4 4 4"/><path d="M12 5v11"/></svg>
+        Request media kit
+      </a>
+      <button class="nav__hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <!-- Mobile slide-down menu -->
+    <nav class="nav__mobile" id="mobileMenu" aria-label="Mobile">
+      <a href="#work" data-nav-mobile>Work</a>
+      <a href="#audience" data-nav-mobile>Audience</a>
+      <a href="#for-hotels" data-nav-mobile>Partner With Me</a>
+      <a href="#inquire" data-nav-mobile>Inquire</a>
+      <a href="#inquire" class="btn btn--dark" data-nav-mobile>Request media kit</a>
+    </nav>
+  </header>
+
+  <span id="top"></span>
+
+  <main>
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="hero">
+      <!-- Auto-scrolling background wall of reel previews. Each column drifts on a CSS
+           keyframe loop (content is duplicated once for a seamless loop). Drop real reels
+           into the <video> tags below: keep them short, compressed, muted + autoplay +
+           loop + playsinline, with a poster frame, so the hero stays under the mobile
+           load budget. main.js pauses these when the hero scrolls out of view. -->
+      <div class="hero__wall" aria-hidden="true">
+        <!-- Each tile shows its poster photo (assets/hero/reelN.jpg) — that's also the
+             MOBILE image, since video is skipped on phones. On desktop the <video> plays
+             on top. To switch a clip on, uncomment its <source>. The clip set repeats
+             once per column for a seamless loop, so put the SAME reel in both copies. -->
+        <div class="hero__col hero__col--1">
+          <div class="hero__track">
+            <!-- set A -->
+            <div class="hero__tile t-a" style="background-image:url('assets/hero/reel1.jpg')"><video class="hero__vid" autoplay muted loop playsinline preload="metadata"><source src="assets/hero/reel1.mp4" type="video/mp4" media="(min-width: 768px)"></video></div>
+            <div class="hero__tile t-b" style="background-image:url('assets/hero/reel2.jpg')"><video class="hero__vid" autoplay muted loop playsinline preload="metadata"><source src="assets/hero/reel2.mp4" type="video/mp4" media="(min-width: 768px)"></video></div>
+            <!-- duplicate of set A for the seamless loop (mirror the same reels) -->
+            <div class="hero__tile t-a" style="background-image:url('assets/hero/reel1.jpg')"><video class="hero__vid" autoplay muted loop playsinline preload="metadata"><source src="assets/hero/reel1.mp4" type="video/mp4" media="(min-width: 768px)"></video></div>
+            <div class="hero__tile t-b" style="background-image:url('assets/hero/reel2.jpg')"><video class="hero__vid" autoplay muted loop playsinline preload="metadata"><source src="assets/hero/reel2.mp4" type="video/mp4" media="(min-width: 768px)"></video></div>
+          </div>
+        </div>
+        <div class="hero__col hero__col--2">
+          <div class="hero__track">
+            <div class="hero__tile t-c" style="background-image:url('assets/hero/reel3.jpg')"><video class="hero__vid" autoplay muted loop playsinline preload="metadata"><source src="assets/hero/reel3.mp4" type="video/mp4" media="(min-width: 768px)"></video></div>
+            <div class="hero__tile t-d" style="background-image:url('assets/hero/reel4.jpg')"><video class="hero__vid" autoplay muted loop playsinline preload="metadata"><source src="assets/hero/reel4.mp4" type="video/mp4" media="(min-width: 768px)"></video></div>
+            <div class="hero__tile t-c" style="background-image:url('assets/hero/reel3.jpg')"><video class="hero__vid" autoplay muted loop playsinline preload="metadata"><source src="assets/hero/reel3.mp4" type="video/mp4" media="(min-width: 768px)"></video></div>
+            <div class="hero__tile t-d" style="background-image:url('assets/hero/reel4.jpg')"><video class="hero__vid" autoplay muted loop playsinline preload="metadata"><source src="assets/hero/reel4.mp4" type="video/mp4" media="(min-width: 768px)"></video></div>
+          </div>
+        </div>
+        <div class="hero__col hero__col--3">
+          <div class="hero__track">
+            <div class="hero__tile t-e" style="background-image:url('assets/hero/reel5.jpg')"><video class="hero__vid" autoplay muted loop playsinline preload="metadata"><source src="assets/hero/reel5.mp4" type="video/mp4" media="(min-width: 768px)"></video></div>
+            <div class="hero__tile t-f" style="background-image:url('assets/hero/reel6.jpg')"><video class="hero__vid" autoplay muted loop playsinline preload="metadata"><source src="assets/hero/reel6.mp4" type="video/mp4" media="(min-width: 768px)"></video></div>
+            <div class="hero__tile t-e" style="background-image:url('assets/hero/reel5.jpg')"><video class="hero__vid" autoplay muted loop playsinline preload="metadata"><source src="assets/hero/reel5.mp4" type="video/mp4" media="(min-width: 768px)"></video></div>
+            <div class="hero__tile t-f" style="background-image:url('assets/hero/reel6.jpg')"><video class="hero__vid" autoplay muted loop playsinline preload="metadata"><source src="assets/hero/reel6.mp4" type="video/mp4" media="(min-width: 768px)"></video></div>
+          </div>
+        </div>
+        <div class="hero__col hero__col--4">
+          <div class="hero__track">
+            <div class="hero__tile t-b" style="background-image:url('assets/hero/reel7.jpg')"><video class="hero__vid" autoplay muted loop playsinline preload="metadata"><source src="assets/hero/reel7.mp4" type="video/mp4" media="(min-width: 768px)"></video></div>
+            <div class="hero__tile t-e" style="background-image:url('assets/hero/reel8.jpg')"><video class="hero__vid" autoplay muted loop playsinline preload="metadata"><source src="assets/hero/reel8.mp4" type="video/mp4" media="(min-width: 768px)"></video></div>
+            <div class="hero__tile t-b" style="background-image:url('assets/hero/reel7.jpg')"><video class="hero__vid" autoplay muted loop playsinline preload="metadata"><source src="assets/hero/reel7.mp4" type="video/mp4" media="(min-width: 768px)"></video></div>
+            <div class="hero__tile t-e" style="background-image:url('assets/hero/reel8.jpg')"><video class="hero__vid" autoplay muted loop playsinline preload="metadata"><source src="assets/hero/reel8.mp4" type="video/mp4" media="(min-width: 768px)"></video></div>
+          </div>
+        </div>
+      </div>
+      <!-- Cream scrim keeps the dark headline + CTA legible over the moving wall -->
+      <div class="hero__scrim" aria-hidden="true"></div>
+
+      <div class="hero__inner">
+        <div class="hero__copy reveal">
+          <h1 class="hero__headline">
+            Coverage that <em>fills rooms</em>, books tables, and puts destinations <em>on the itinerary</em>.
+          </h1>
+          <p class="hero__bio">
+            I'm Owais — a Dubai food and travel creator reaching 2.4M affluent UAE, KSA and UK
+            travellers a month, at 6.2% engagement. Restaurants trust me with their launches; hotels
+            and destination boards trust me to turn a property into a place guests book. Licensed,
+            full usage rights, ready to contract.
+          </p>
+          <div class="hero__ctas">
+            <a href="#inquire" class="btn btn--dark btn--lg">Request media kit &amp; rates</a>
+            <a href="#work" class="link-arrow">See recent work <span aria-hidden="true">→</span></a>
+          </div>
+          <!-- Compliance signals, above the fold: UAE brands must verify creator
+               licensing before contracting (Media Council permit, eff. 1 Feb 2026;
+               hiring brand liable up to AED 1M). Full permit no. is in the footer. -->
+          <ul class="hero__trust" aria-label="Credentials">
+            <li>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l8 3v6c0 5-3.4 8.6-8 11-4.6-2.4-8-6-8-11V5l8-3z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8.5 12l2.5 2.5 4.5-5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              UAE Media Council licensed
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M9 12l2 2 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              Full usage rights
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 7v5l3 2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              5–7 day delivery
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= STATS BAR (sticky, dark) ================= -->
+    <section class="stats" id="stats" aria-label="Key statistics">
+      <div class="stats__inner">
+        <div class="stat">
+          <span class="stat__label">Followers</span>
+          <span class="stat__value">185K+</span>
+        </div>
+        <div class="stat">
+          <span class="stat__label">Monthly Reach</span>
+          <span class="stat__value">2.4M</span>
+        </div>
+        <div class="stat">
+          <span class="stat__label">Engagement</span>
+          <span class="stat__value">6.2%</span>
+        </div>
+        <div class="stat">
+          <span class="stat__label">Audience</span>
+          <span class="stat__value">UAE / KSA / UK</span>
+        </div>
+        <div class="stat__context">Engagement benchmark: industry avg 1–3%</div>
+      </div>
+    </section>
+
+    <!-- ================= PROOF OF CRAFT — statement + collaborations ticker ================= -->
+    <section class="craft">
+      <div class="craft__inner">
+        <div class="craft__text reveal">
+          <span class="eyebrow">Proof of Craft</span>
+          <p class="craft__line">Nearly every <em>Michelin-starred</em> kitchen in Dubai — covered.</p>
+          <p class="craft__sub">That same editorial eye goes into the hotels, resorts and destinations people travel for, too.</p>
+        </div>
+
+        <!-- Three horizontal marquee rows (alternating direction). Each row's list is
+             duplicated once for a seamless loop; all pause on hover. -->
+        <div class="craft__rows" aria-label="Selected collaborations">
+          <div class="craft__row">
+            <div class="craft__rtrack">
+              <ul class="craft__rlist"><li>Atlantis The Royal</li><li>Five Palm Jumeirah</li><li>Four Seasons</li><li>Atlantis The Royal</li><li>Five Palm Jumeirah</li><li>Four Seasons</li></ul>
+              <ul class="craft__rlist" aria-hidden="true"><li>Atlantis The Royal</li><li>Five Palm Jumeirah</li><li>Four Seasons</li><li>Atlantis The Royal</li><li>Five Palm Jumeirah</li><li>Four Seasons</li></ul>
+            </div>
+          </div>
+          <div class="craft__row craft__row--rev">
+            <div class="craft__rtrack">
+              <ul class="craft__rlist"><li>Visit Dubai</li><li>Emaar Hospitality</li><li>Jamavar</li><li>Visit Dubai</li><li>Emaar Hospitality</li><li>Jamavar</li></ul>
+              <ul class="craft__rlist" aria-hidden="true"><li>Visit Dubai</li><li>Emaar Hospitality</li><li>Jamavar</li><li>Visit Dubai</li><li>Emaar Hospitality</li><li>Jamavar</li></ul>
+            </div>
+          </div>
+          <div class="craft__row">
+            <div class="craft__rtrack">
+              <ul class="craft__rlist"><li>Mimi Mei Fair</li><li>Little Miss India</li><li>Khadak</li><li>Mimi Mei Fair</li><li>Little Miss India</li><li>Khadak</li></ul>
+              <ul class="craft__rlist" aria-hidden="true"><li>Mimi Mei Fair</li><li>Little Miss India</li><li>Khadak</li><li>Mimi Mei Fair</li><li>Little Miss India</li><li>Khadak</li></ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= AUDIENCE — demographics ================= -->
+    <section class="section section--alt" id="audience">
+      <div class="section__head reveal">
+        <span class="eyebrow">Who's Watching</span>
+        <h2 class="section__title">My audience is <em>your next guest</em></h2>
+        <p class="section__sub">You buy on audience fit, not follower count. Here's the breakdown.</p>
+      </div>
+
+      <!-- REPLACE all demographic figures with real Instagram/TikTok insights data -->
+      <div class="aud">
+        <div class="aud__col reveal">
+          <h3 class="aud__h">Age</h3>
+          <div class="bars">
+            <div class="bar"><span class="bar__label">25–34</span><div class="bar__track"><div class="bar__fill" data-pct="48"></div></div><span class="bar__val">48%</span></div>
+            <div class="bar"><span class="bar__label">35–44</span><div class="bar__track"><div class="bar__fill" data-pct="31"></div></div><span class="bar__val">31%</span></div>
+            <div class="bar"><span class="bar__label">18–24</span><div class="bar__track"><div class="bar__fill" data-pct="12"></div></div><span class="bar__val">12%</span></div>
+            <div class="bar"><span class="bar__label">45+</span><div class="bar__track"><div class="bar__fill" data-pct="9"></div></div><span class="bar__val">9%</span></div>
+          </div>
+
+          <h3 class="aud__h aud__h--gap">Top geographies</h3>
+          <div class="bars">
+            <div class="bar"><span class="bar__label">UAE</span><div class="bar__track"><div class="bar__fill" data-pct="41"></div></div><span class="bar__val">41%</span></div>
+            <div class="bar"><span class="bar__label">Saudi Arabia</span><div class="bar__track"><div class="bar__fill" data-pct="22"></div></div><span class="bar__val">22%</span></div>
+            <div class="bar"><span class="bar__label">UK</span><div class="bar__track"><div class="bar__fill" data-pct="14"></div></div><span class="bar__val">14%</span></div>
+            <div class="bar"><span class="bar__label">Rest of GCC</span><div class="bar__track"><div class="bar__fill" data-pct="12"></div></div><span class="bar__val">12%</span></div>
+            <div class="bar"><span class="bar__label">Europe</span><div class="bar__track"><div class="bar__fill" data-pct="11"></div></div><span class="bar__val">11%</span></div>
+          </div>
+        </div>
+
+        <div class="aud__col reveal">
+          <div class="tiles">
+            <div class="tile">
+              <span class="tile__label">Gender</span>
+              <span class="tile__value">54% women · 46% men</span> <!-- REPLACE with real split -->
+            </div>
+            <div class="tile">
+              <span class="tile__label">Audience interests</span>
+              <span class="tile__value">Fine dining · luxury travel · hotels &amp; resorts · premium lifestyle</span>
+            </div>
+            <div class="tile">
+              <span class="tile__label">Income skew</span>
+              <span class="tile__value">High disposable income · frequent international travellers</span>
+            </div>
+          </div>
+
+          <p class="aud__takeaway">
+            Affluent GCC and UK travellers in prime booking age, already planning their next stay —
+            the exact profile a luxury property pays to reach.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= RECENT REELS &amp; POSTS — proof of craft ================= -->
+    <section class="section" id="work">
+      <div class="section__head section__head--row reveal">
+        <div>
+          <span class="eyebrow">Recent Work</span>
+          <h2 class="section__title">Recent coverage</h2>
+        </div>
+        <p class="section__sub section__sub--right">A snapshot of recent work, with live numbers.</p>
+      </div>
+
+      <!-- REPLACE: real Instagram embeds or images -->
+      <div class="reels">
+        <figure class="reel reel--45 reveal">
+          <div class="reel__media reel__media--a" style="background-image:url('assets/recent-reels/reel1.jpg')" aria-hidden="true"></div>
+          <figcaption class="reel__meta"><span class="reel__stats">1.4M · 62K</span><span class="reel__pill">IG Video</span></figcaption>
+          <span class="reel__alt">Desert dunes aerial</span>
+        </figure>
+        <figure class="reel reel--169 reveal">
+          <div class="reel__media reel__media--b" style="background-image:url('assets/recent-reels/reel2.jpg')" aria-hidden="true"></div>
+          <figcaption class="reel__meta"><span class="reel__stats">890K · 41K</span><span class="reel__pill">IG Reel</span></figcaption>
+          <span class="reel__alt">Coffee pour close-up</span>
+        </figure>
+        <figure class="reel reel--45 reveal">
+          <div class="reel__media reel__media--c" style="background-image:url('assets/recent-reels/reel3.jpg')" aria-hidden="true"></div>
+          <figcaption class="reel__meta"><span class="reel__stats">340K · 18K</span><span class="reel__pill">IG Post</span></figcaption>
+          <span class="reel__alt">Camera flatlay</span>
+        </figure>
+        <figure class="reel reel--169 reveal">
+          <div class="reel__media reel__media--d" style="background-image:url('assets/recent-reels/reel4.jpg')" aria-hidden="true"></div>
+          <figcaption class="reel__meta"><span class="reel__stats">2.1M · 94K</span><span class="reel__pill">IG Reel</span></figcaption>
+          <span class="reel__alt">Low-light restaurant ambience</span>
+        </figure>
+        <figure class="reel reel--45 reveal">
+          <div class="reel__media reel__media--e" style="background-image:url('assets/recent-reels/reel5.jpg')" aria-hidden="true"></div>
+          <figcaption class="reel__meta"><span class="reel__stats">670K · 29K</span><span class="reel__pill">IG Post</span></figcaption>
+          <span class="reel__alt">Hotel pool sunrise</span>
+        </figure>
+        <figure class="reel reel--169 reveal">
+          <div class="reel__media reel__media--f" style="background-image:url('assets/recent-reels/reel6.jpg')" aria-hidden="true"></div>
+          <figcaption class="reel__meta"><span class="reel__stats">1.1M · 52K</span><span class="reel__pill">IG Reel</span></figcaption>
+          <span class="reel__alt">Fine-dining plated dish</span>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ================= PARTNER WITH ME — hospitality + dining pitch ================= -->
+    <section class="section section--alt" id="for-hotels">
+      <div class="section__head reveal">
+        <span class="eyebrow">Partnerships</span>
+        <h2 class="section__title">Coverage that fills <em>rooms and tables</em></h2>
+        <p class="section__sub">Restaurants, hotels, destinations. Every brief is different. Every campaign is built around one number: bookings.</p>
+      </div>
+
+      <div class="hotels">
+        <div class="hotels__left reveal">
+          <ol class="deliverables">
+            <li>
+              <h3>The Opening Story</h3>
+              <p>A cinematic reveal — room, dining room or destination — that makes a viewer stop
+                 and search for availability. Yours to run on paid and owned channels.</p>
+            </li>
+            <li>
+              <h3>The Experience Series</h3>
+              <p>3–5 pieces across your signature experiences — F&amp;B, interiors, spa, pool or
+                 local programming — each framed as the stay or meal your ideal guest is already
+                 searching for.</p>
+            </li>
+            <li>
+              <h3>The Content Library</h3>
+              <p>Every asset in full resolution with 12-month paid-media usage rights — campaign-ready
+                 stock for your own marketing.</p>
+            </li>
+            <li>
+              <h3>Audience Match</h3>
+              <p>77% UAE, KSA and UK, aged 25–44, high disposable income, frequent travellers —
+                 your booking pipeline, not a vanity reach number.</p>
+            </li>
+          </ol>
+        </div>
+
+        <aside class="hotels__right">
+          <div class="testimonial reveal">
+            <blockquote>
+              "Owais delivered the most-watched launch content we'd ever run. We were fully
+              booked the week his reel went live — and we still use the footage in our own ads."
+            </blockquote>
+            <cite>— Marketing Lead, Michelin-starred restaurant group, Dubai</cite>
+            <p class="testimonial__note">Hotel references available on request.</p>
+          </div>
+        </aside>
+      </div>
+
+      <div class="benchmarks reveal">
+        <div class="benchmark">
+          <span class="benchmark__num">48 hrs</span>
+          <span class="benchmark__label">Typical time to fully booked after launch coverage</span>
+        </div>
+        <div class="benchmark">
+          <span class="benchmark__num">14%</span>
+          <span class="benchmark__label">Average save rate <em>(industry benchmark: 2–3%)</em></span>
+        </div>
+        <div class="benchmark">
+          <span class="benchmark__num">6.2%</span>
+          <span class="benchmark__label">Engagement rate <em>(industry benchmark: 1–3%)</em></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= WAYS WE WORK + INTERNATIONAL ================= -->
+    <section class="section">
+      <div class="section__head reveal">
+        <span class="eyebrow">Engagement Models</span>
+        <h2 class="section__title">Ways we can <em>partner</em></h2>
+      </div>
+
+      <ol class="ways">
+        <li class="way reveal">
+          <span class="way__num">01</span>
+          <div class="way__body">
+            <h3>Hotel &amp; resort press trips</h3>
+            <p>Press trips and residencies, typically 2–5 days. Full package: reels, stories,
+               photo set and usage rights, scoped to your campaign.</p>
+          </div>
+        </li>
+        <li class="way reveal">
+          <span class="way__num">02</span>
+          <div class="way__body">
+            <h3>Destination campaigns</h3>
+            <p>Tourism boards and regional launches — multi-piece narrative coverage that puts a
+               destination on the itinerary.</p>
+          </div>
+        </li>
+        <li class="way reveal">
+          <span class="way__num">03</span>
+          <div class="way__body">
+            <h3>Restaurant &amp; cafe features</h3>
+            <p>Dedicated reel, story set and carousel for openings and seasonal menus — shot,
+               edited and posted by me.</p>
+          </div>
+        </li>
+        <li class="way reveal">
+          <span class="way__num">04</span>
+          <div class="way__body">
+            <h3>Ambassadorships &amp; licensing</h3>
+            <p>Long-term partnerships and content licensing — a consistent, on-brand face across a
+               season or property portfolio.</p>
+          </div>
+        </li>
+        <li class="way reveal">
+          <span class="way__num">05</span>
+          <div class="way__body">
+            <h3>International press trips</h3>
+            <p>Available beyond the UAE, with engaged audiences across KSA, the UK and Europe.
+               Permitting and compliance handled; deliverables scoped per trip.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ================= INQUIRE — the conversion section ================= -->
+    <section class="section inquire" id="inquire">
+      <div class="inquire__inner">
+        <div class="section__head reveal">
+          <span class="eyebrow eyebrow--light">Start a Conversation</span>
+          <h2 class="section__title section__title--light">Let's fill <em>your rooms</em></h2>
+          <p class="section__sub section__sub--light">
+            Tell me about your property or campaign. I'll send the media kit, rates and licensing details within 24 hours.
+          </p>
+        </div>
+
+        <!-- REPLACE: form endpoint (Web3Forms / Formspree — works on Cloudflare Pages static hosting) -->
+        <form class="form reveal" id="inquiryForm" action="REPLACE_WITH_FORM_ENDPOINT" method="POST" novalidate>
+          <div class="form__row">
+            <label class="field">
+              <span class="field__label">Name</span>
+              <input type="text" name="name" autocomplete="name" required>
+              <span class="field__error" data-error></span>
+            </label>
+            <label class="field">
+              <span class="field__label">Company / property</span>
+              <input type="text" name="company" autocomplete="organization" required>
+              <span class="field__error" data-error></span>
+            </label>
+          </div>
+
+          <div class="form__row">
+            <label class="field">
+              <span class="field__label">What you're planning</span>
+              <select name="planning" required>
+                <option value="" disabled selected>Select one…</option>
+                <option>Hotel stay</option>
+                <option>Restaurant feature</option>
+                <option>Destination campaign</option>
+                <option>Ambassadorship</option>
+                <option>Other</option>
+              </select>
+              <span class="field__error" data-error></span>
+            </label>
+            <label class="field">
+              <span class="field__label">Email</span>
+              <input type="email" name="email" autocomplete="email" required>
+              <span class="field__error" data-error></span>
+            </label>
+          </div>
+
+          <button type="submit" class="btn btn--gold btn--lg form__submit">Request media kit &amp; rates</button>
+
+          <p class="form__success" id="formSuccess" role="status" hidden>
+            Thanks — I'll be in touch within 24 hours.
+          </p>
+
+          <!-- mailto fallback directly beneath the form -->
+          <p class="form__fallback">
+            Prefer email?
+            <!-- REPLACE: email -->
+            <a href="mailto:hello@owaiskhan.co">hello@owaiskhan.co</a>
+            ·
+            <!-- REPLACE: WhatsApp number -->
+            <a href="https://wa.me/971XXXXXXXXX" class="wa">
+              <svg viewBox="0 0 24 24" aria-hidden="true" width="14" height="14"><path fill="currentColor" d="M12.04 2a9.9 9.9 0 0 0-8.5 14.96L2 22l5.18-1.36A9.9 9.9 0 1 0 12.04 2zm0 1.8a8.1 8.1 0 0 1 6.86 12.4 8.1 8.1 0 0 1-11.06 2.5l-.39-.23-3.07.8.82-3-.25-.4a8.1 8.1 0 0 1 7.13-12.07zm-2.5 4.3c-.18 0-.47.07-.72.34-.25.27-.95.93-.95 2.26 0 1.33.97 2.62 1.1 2.8.14.18 1.9 2.9 4.6 3.96 2.26.89 2.72.71 3.21.67.5-.05 1.6-.65 1.83-1.28.22-.63.22-1.17.16-1.28-.07-.11-.25-.18-.52-.31-.27-.14-1.6-.79-1.84-.88-.25-.09-.43-.14-.61.14-.18.27-.7.88-.86 1.06-.16.18-.32.2-.59.07-.27-.14-1.13-.42-2.16-1.33-.8-.71-1.34-1.6-1.5-1.87-.16-.27-.02-.42.12-.55.12-.12.27-.32.4-.48.14-.16.18-.27.27-.45.09-.18.05-.34-.02-.48-.07-.14-.6-1.49-.84-2.04-.22-.53-.44-.46-.6-.47h-.5z"/></svg>
+              WhatsApp +971XXXXXXXXX
+            </a>
+          </p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <span class="footer__left">Owais Khan © 2026 — Dubai, UAE</span>
+    <!-- REPLACE: permit number -->
+    <span class="footer__center">UAE Media Council Advertiser Permit #XXXX</span>
+    <span class="footer__right">
+      <a href="#">Privacy Policy</a> · <a href="#">Terms of Service</a>
+    </span>
+  </footer>
+
+  <script src="main.js" defer></script>
+</body>
+</html>

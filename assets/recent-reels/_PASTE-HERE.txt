@@ -1,0 +1,5 @@
+RECENT REELS & POSTS GRID — paste files here
+============================================
+6 images, already wired into index.html: reel1.jpg … reel6.jpg
+Ratios vary (4:5 and 16:9) — anything works, they're cropped to fill.
+A missing file just shows a warm placeholder tone (reel3.jpg is not here yet).

@@ -1,0 +1,16 @@
+HERO BACKGROUND VIDEO WALL — paste files here
+=============================================
+8 clips, each shown twice across the 4 columns (mapping below).
+
+Videos (desktop motion):   reel1.mp4 … reel8.mp4   (MP4 / H.264, vertical 9:16, muted, short ~4-8s, <~1.5MB)
+Posters (mobile photo +    reel1.jpg … reel8.jpg   (one per clip, same 9:16 frame)
+ desktop poster):
+
+Column 1 -> reel1, reel2
+Column 2 -> reel3, reel4
+Column 3 -> reel5, reel6
+Column 4 -> reel7, reel8
+
+The .jpg posters show immediately. The .mp4 videos start playing once you
+uncomment their <source> in index.html (search "assets/hero/reel"). On phones
+only the .jpg is used — video is skipped.
